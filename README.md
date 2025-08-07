@@ -19,6 +19,26 @@ npm install
 ```bash
 npm run dev
 ```
+## Endpoints disponibles
+
+### Authentification
+- `POST /api/auth/login` - Connexion utilisateur
+
+### Utilisateurs
+- `GET /api/users` - Liste paginée des utilisateurs (admin)
+- `POST /api/users` - Créer un utilisateur (admin)
+- `GET /api/users/me` - Profil utilisateur connecté
+- `PUT /api/users/:id` - Modifier un utilisateur (soi-même ou admin)
+- `DELETE /api/users/:id` - Supprimer un utilisateur (admin)
+
+
+### Utilisateur par défaut
+- `Base de données initialisée avec utilisateur admin par défaut`
+- `Email: admin@example.com`
+- `Mot de passe: admin123`  
+
+
+
 
 # frontend
 
